@@ -1,1 +1,0 @@
-SVG Shamir news 
